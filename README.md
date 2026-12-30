@@ -5,24 +5,24 @@
 --------------------------------------------------------------------------------
 
 [原始來源 ROM (Base ROM)]
-  檔名          ：Crayon Shin-chan - Ora to Shiro wa Otomodachi Da yo (Japan).gb
-  檔案大小      ：131,072 bytes (128 KB / 8 Banks)
-  ROM Header    ：Title="GB KUREYON SHIN" | MBC1 (0x01) | CGB Flag=0x00 (DMG)
+-  檔名          ：Crayon Shin-chan - Ora to Shiro wa Otomodachi Da yo (Japan).gb
+-  檔案大小      ：131,072 bytes (128 KB / 8 Banks)
+-  ROM Header    ：Title="GB KUREYON SHIN" | MBC1 (0x01) | CGB Flag=0x00 (DMG)
                   ROM Size Code=0x02 | Header Checksum=0x0A | Global Checksum=0xA182
-  CRC32         ：2699942C
-  MD5           ：A5D383A5F6E9D61B505429257F2C44C1
-  SHA-1         ：E8DA27B1B782C154B65BA6CDC2E3915925A67566
-  SHA-256       ：4FECB523B034023923E30440EBCFFE502858E48C536301DB0284D14DB6F7D01E
+-  CRC32         ：2699942C
+-  MD5           ：A5D383A5F6E9D61B505429257F2C44C1
+-  SHA-1         ：E8DA27B1B782C154B65BA6CDC2E3915925A67566
+-  SHA-256       ：4FECB523B034023923E30440EBCFFE502858E48C536301DB0284D14DB6F7D01E
 
 
 [ROM 補丁檔 (Patch File)]
-  檔名          ：Crayon Shin-chan 1_ZhTW.bps
-  檔案大小      ：37,608 bytes (36.73 KB)
-  CRC32 (整檔)  ：2144DF1C
-  CRC32 (表尾驗)：A234EE42  
-  MD5           ：66A005BE6F906D054907637AE7EA08A1
-  SHA-1         ：2DE4A62DF18A06FEFCD98DC8EB5C8AB456E7D91E
-  SHA-256       ：E257E0FE1853994E1F7F4D91408616109CA77E087598263BDBC029DF7ADFBA67
+-  檔名          ：Crayon Shin-chan 1_ZhTW.bps
+-  檔案大小      ：37,608 bytes (36.73 KB)
+-  CRC32 (整檔)  ：2144DF1C
+-  CRC32 (表尾驗)：A234EE42  
+-  MD5           ：66A005BE6F906D054907637AE7EA08A1
+-  SHA-1         ：2DE4A62DF18A06FEFCD98DC8EB5C8AB456E7D91E
+-  SHA-256       ：E257E0FE1853994E1F7F4D91408616109CA77E087598263BDBC029DF7ADFBA67
 
 --------------------------------------------------------------------------------
 2. 補丁套用方式 (How to Apply)
